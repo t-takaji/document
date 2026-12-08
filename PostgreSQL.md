@@ -88,11 +88,11 @@ SELECT setval('goodsseq', 1000, true);
 #### 2. restore
 ##### DB
 ```
-/usr/pgsql-9.6/bin/pg_restore --clean -h {ホスト名} -p {ポ―ト番号} -U {ユーザ名} -d dbname -v {リストアするファイルのパス}/db_yyyymmdd.back
+/usr/pgsql-9.6/bin/pg_restore --clean -h {ホスト名} -p {ポ―ト番号} -U {ユーザ名} -d {DB名} -v {リストアするファイルのパス}/db_yyyymmdd.back
 ```
 ##### テーブルのみ
 ```
-/usr/pgsql-9.6/bin/pg_restore -U {ユーザ名} -d dbname -t {テーブル名} -h {ホスト名} -p {ポ―ト番号} {リストアするファイルのパス}/db_yyyymmdd.back
+/usr/pgsql-9.6/bin/pg_restore -U {ユーザ名} -d {DB名} -t {テーブル名} -h {ホスト名} -p {ポ―ト番号} {リストアするファイルのパス}/db_yyyymmdd.back
 ```
 
 #### Windowsでのダンプ・リストア
